@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - Skill Friend</title>
+    <link rel="stylesheet" href="style.css" />
+    <meta name="description" content="Get in touch with the Skill Friend team. We're here to help you on your learning journey." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <!-- Main Application Wrapper -->
+    <div id="app" class="app-container">
+      <!-- Navigation -->
+      <nav class="navbar">
+        <div class="nav-container">
+          <div class="nav-brand">
+            <a href="/" class="logo" style="text-decoration: none; color: inherit;">
+              <span class="logo-icon">🚀</span>
+              <span class="logo-text">Skill Friend</span>
+            </a>
+          </div>
+          <div class="nav-menu" id="navMenu">
+            <a href="/#home" class="nav-link">Home</a>
+            <a href="/#courses" class="nav-link">Courses</a>
+            <a href="/#challenges" class="nav-link">Challenges</a>
+            <a href="/#certificates" class="nav-link">Certificates</a>
+            <a href="/contact.html" class="nav-link">Contact</a>
+          </div>
+          <div class="nav-toggle" id="navToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Contact Section -->
+      <section id="contact-us" class="contact-page-section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-description">
+              We're here to help. Reach out to our team with any questions.
+            </p>
+          </div>
+          <div class="contact-grid">
+            <div class="contact-card">
+              <h3 class="contact-name">M.CHIRU</h3>
+              <p class="contact-role">CEO & Founder</p>
+              <a href="mailto:chirusai0302@gmail.com" class="btn btn-outline">chirusai0302@gmail.com</a>
+            </div>
+            <div class="contact-card">
+              <h3 class="contact-name">K.NAVEEN</h3>
+              <p class="contact-role">Co-Founder</p>
+              <p class="contact-email-placeholder">Contact via main support</p>
+            </div>
+            <div class="contact-card">
+              <h3 class="contact-name">A.MAHENDRA</h3>
+              <p class="contact-role">Co-Founder</p>
+              <p class="contact-email-placeholder">Contact via main support</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="container">
+          <div class="footer-content">
+            <div class="footer-brand">
+              <div class="logo">
+                <span class="logo-icon">🚀</span>
+                <span class="logo-text">Skill Friend</span>
+              </div>
+              <p class="footer-description">
+                Empowering the next generation of developers through gamified learning and interactive education.
+              </p>
+            </div>
+            <div class="footer-links">
+              <div class="footer-column">
+                <h4 class="footer-title">Navigate</h4>
+                <a href="/#courses" class="footer-link">Courses</a>
+                <a href="/#challenges" class="footer-link">Challenges</a>
+                <a href="/#certificates" class="footer-link">Certificates</a>
+              </div>
+              <div class="footer-column">
+                <h4 class="footer-title">Company</h4>
+                <a href="/#pricing" class="footer-link">Pricing</a>
+              </div>
+              <div class="footer-column">
+                <h4 class="footer-title">Support</h4>
+                <a href="/contact.html" class="footer-link">Contact Us</a>
+              </div>
+            </div>
+          </div>
+          <div class="footer-bottom">
+            <p class="footer-copyright">
+              © 2025 Skill Friend. Built with ❤️ for students.
+            </p>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script>
+      // Simple mobile nav toggle for contact page
+      document.addEventListener('DOMContentLoaded', () => {
+        const navToggle = document.getElementById('navToggle');
+        const navMenu = document.getElementById('navMenu');
+        if (navToggle && navMenu) {
+          navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('nav-menu-active');
+            navToggle.classList.toggle('nav-toggle-active');
+          });
+        }
+      });
+    </script>
+  </body>
+</html>
